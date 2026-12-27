@@ -12,7 +12,7 @@ Sedef'in kurucusuyum. Arayüz, web sitesi, bot ve içerik yönetimi için ürün
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="logo/sedef-cms-logo-dark.svg"><img src="logo/sedef-cms-logo-light.svg" height="36" alt="Sedef CMS"></picture><br>İçerik ekipleri için. Yakında.
 
-Hepsi [sedef.dev](https://sedef.dev/tr/) adresinde bir arada.
+Logomuzdaki yıldız da yukarıdaki desen de sedef kakmadan geliyor. Yani Osmanlı saraylarının kapılarını, tahtlarını süsleyen o ince el işçiliğinden. Ürünlerin hepsi [sedef.dev](https://sedef.dev/tr/) adresinde bir arada.
 
 <br>
 
@@ -28,4 +28,4 @@ I'm the founder of Sedef. We make products for interfaces, websites, bots and co
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="logo/sedef-cms-logo-dark.svg"><img src="logo/sedef-cms-logo-light.svg" height="36" alt="Sedef CMS"></picture><br>For content teams. Coming soon.
 
-You can find them all at [sedef.dev](https://sedef.dev/en/).
+Sedef is Turkish for mother-of-pearl. The star in our logo and the pattern above come from the fine handmade inlay on the doors and thrones of Ottoman palaces. You can find all our products at [sedef.dev](https://sedef.dev/en/).
